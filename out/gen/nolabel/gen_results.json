@@ -1,0 +1,30 @@
+{
+ "none_control_0400000_n5000_e50": {
+  "fid_adm": 67.70419796250832,
+  "inception_score": 15.299972475506582,
+  "inception_score_std": 1.025431284548602,
+  "arm": "control",
+  "step": "0400000",
+  "label": "none",
+  "n": 5000,
+  "nfe": 50,
+  "sampler": "euler-ode",
+  "precision": "tf32",
+  "seed": 0,
+  "seconds": 912.0
+ },
+ "none_repa_0400000_n5000_e50": {
+  "fid_adm": 46.52325387708623,
+  "inception_score": 23.0534113293847,
+  "inception_score_std": 0.7355859925343741,
+  "arm": "repa",
+  "step": "0400000",
+  "label": "none",
+  "n": 5000,
+  "nfe": 50,
+  "sampler": "euler-ode",
+  "precision": "tf32",
+  "seed": 0,
+  "seconds": 787.0
+ }
+}
