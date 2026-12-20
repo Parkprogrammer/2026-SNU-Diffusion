@@ -1,0 +1,9 @@
+# Downloads, prepared inputs and reruns are made by scripts/fetch.sh and scripts/run_all.sh.
+weights/
+dl/
+data/
+rerun/
+
+# Python caches.
+__pycache__/
+*.pyc
